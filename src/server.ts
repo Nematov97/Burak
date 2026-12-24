@@ -8,7 +8,7 @@
 
 //MVC = MODEL VIEW CONTROLLER
 
-//Design pattern: MIddleware, Decotar (EX: Qo'ldagi bir bo'lak suyakchalari)
+//Design pattern: MIddleware, Decorator (EX: Qo'ldagi bir bo'lak suyakchalari)
 
 //import moment from "moment"; //const moment = require('moment);
 // console.log("PORT:", process.env.PORT);

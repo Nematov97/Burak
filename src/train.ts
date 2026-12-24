@@ -9,3 +9,13 @@ function getSquareNumber(arr: number[]) {
   });
 }
 console.log(getSquareNumber([3, 4, 6]));
+
+function getNameLength(arr: string[]) {
+  return arr.map((ele) => {
+    return {
+      name: ele,
+      length: ele.length,
+    };
+  });
+}
+console.log(getNameLength(["Neo"]));
