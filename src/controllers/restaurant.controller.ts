@@ -18,11 +18,11 @@ restaurantController.getLogin = (req: Request, res: Response) => {
   }
 };
 
-restaurantController.getSingup = (req: Request, res: Response) => {
+restaurantController.getSignup = (req: Request, res: Response) => {
   try {
     res.send("Signup Page");
   } catch (err) {
-    console.log("Error, getSingup:", err);
+    console.log("Error, getSignup:", err);
   }
 };
 

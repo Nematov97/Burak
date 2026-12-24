@@ -2,7 +2,7 @@ import express, { Request, Response } from "express";
 import { T } from "../libs/types/common";
 // REACT
 
-// const memberController: T = {};
+const memberController: T = {};
 // memberController.goHome = (req: Request, res: Response) => {
 //   try {
 //     res.send("Home Page");
@@ -19,11 +19,11 @@ import { T } from "../libs/types/common";
 //   }
 // };
 
-// memberController.getSingup = (req: Request, res: Response) => {
+// memberController.getSignup = (req: Request, res: Response) => {
 //   try {
 //     res.send("Signup Page");
 //   } catch (err) {
-//     console.log("Error, getSingup:", err);
+//     console.log("Error, getSignup:", err);
 //   }
 // };
 

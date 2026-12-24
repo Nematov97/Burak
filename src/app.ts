@@ -17,6 +17,6 @@ app.set("views", path.join(__dirname, "views"));
 
 /** 4-ROUTERS **/
 app.use("/admin", routerAdmin); // BSSR: EJS
-app.use("/", router); //Middleware Design Pattern // SPA: REACT
+app.use("/", router); //Middleware Design Pattern //REACT
 
 export default app;

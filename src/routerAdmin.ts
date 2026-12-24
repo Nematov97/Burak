@@ -6,6 +6,6 @@ routerAdmin.get("/", restaurantController.goHome);
 
 routerAdmin.get("/login", restaurantController.getLogin);
 
-routerAdmin.get("/singup", restaurantController.getSingup);
+routerAdmin.get("/signup", restaurantController.getSignup);
 
 export default routerAdmin;

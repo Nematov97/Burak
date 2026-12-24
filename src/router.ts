@@ -6,6 +6,6 @@ import memberController from "./controllers/member.controller";
 
 // router.get("/login", memberController.getLogin);
 
-// router.get("/singup", memberController.getSingup);
+// router.get("/signup", memberController.getSingup);
 
 export default router;
