@@ -21,6 +21,7 @@
 // console.log(getNameLength(["Neo"]));
 
 // TASK N
+
 function palindromCheck(a: string) {
   const splitWord = a.split("").reverse().join("");
   if (a === splitWord) {
@@ -29,4 +30,4 @@ function palindromCheck(a: string) {
     return false;
   }
 }
-console.log(palindromCheck("dad"));
+console.log(palindromCheck("racecar"));
