@@ -20,6 +20,7 @@
 // }
 // console.log(getNameLength(["Neo"]));
 
+// TASK N
 function palindromCheck(a: string) {
   const splitWord = a.split("").reverse().join("");
   if (a === splitWord) {
